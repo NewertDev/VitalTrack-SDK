@@ -1,0 +1,31 @@
+NEWERT SDK License
+
+Copyright (c) 2026 NEWERT. All rights reserved.
+
+1. Free of charge. NEWERT grants you a free, non-exclusive, non-transferable
+   license to use this SDK, including the compiled libraries it contains, to
+   develop applications for personal and commercial use.
+
+2. No agreement needed for evaluation, development and personal use. You may
+   review the SDK, develop with it and use it personally without a separate
+   agreement with NEWERT.
+
+3. Commercial use. Before you distribute or otherwise use an application built
+   with this SDK commercially, you must sign a free SDK usage agreement with
+   NEWERT in writing. Contact NEWERT to obtain the agreement.
+
+4. Notice. Every application that includes this SDK must retain the copyright
+   notice above and a notice that it uses the NEWERT SDK under this license,
+   for example in its about screen or open-source licenses page.
+
+5. Restrictions. You may distribute the SDK only as part of an application
+   built with it, not on its own. You may not reverse engineer, decompile or
+   disassemble the compiled libraries, except where applicable law expressly
+   permits this despite this restriction.
+
+6. No warranty. THE SDK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. IN NO EVENT SHALL NEWERT BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SDK.
+
+7. Not a medical device. The SDK is not a medical device and its output is not
+   intended for diagnosis or treatment.
