@@ -127,7 +127,7 @@ class CoreLibrary {
     if (Platform.isWindows) {
       return DynamicLibrary.open('vitaltrack_ppg_core.dll');
     }
-    if (Platform.isIOS) {
+    if (Platform.isIOS || Platform.isMacOS) {
       return DynamicLibrary.open(
           'VitalTrackPpgCore.framework/VitalTrackPpgCore');
     }

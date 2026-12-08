@@ -16,9 +16,10 @@ A Flutter package that connects to the VitalTrack PPG band and delivers **PPG**,
 | Platform | Support |
 |---|---|
 | Android | 7.0 (API 24) or later, arm64-v8a / armeabi-v7a / x86_64 |
+| iOS | 16.0 or later |
+| macOS | 12.0 or later, Apple Silicon / Intel |
 | Windows | 10 or later, x64 |
 | Linux | x64, glibc 2.34 or later (Ubuntu 22.04 or later), BlueZ |
-| iOS | In a later version |
 
 ## Installation
 
@@ -118,6 +119,34 @@ example app).
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
 
+### iOS
+
+Add a Bluetooth usage description to `ios/Runner/Info.plist`.
+
+```xml
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Bluetooth is used to connect to the PPG device.</string>
+```
+
+### macOS
+
+Add the Bluetooth entitlement to both `macos/Runner/DebugProfile.entitlements` and
+`macos/Runner/Release.entitlements`:
+
+```xml
+<key>com.apple.security.device.bluetooth</key>
+<true/>
+```
+
+and a Bluetooth usage description to `macos/Runner/Info.plist`:
+
+```xml
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Bluetooth is used to connect to the PPG device.</string>
+```
+
+The deployment target must be macOS 12.0 or later (`platform :osx, '12.0'` in `macos/Podfile`).
+
 ### Linux
 
 BlueZ must be running (`systemctl status bluetooth`), and the user account must be allowed to
@@ -157,9 +186,10 @@ Flutter 패키지입니다.
 | 플랫폼 | 지원 |
 |---|---|
 | Android | 7.0 (API 24) 이상, arm64-v8a / armeabi-v7a / x86_64 |
+| iOS | 16.0 이상 |
+| macOS | 12.0 이상, Apple Silicon / Intel |
 | Windows | 10 이상, x64 |
 | Linux | x64, glibc 2.34 이상 (Ubuntu 22.04 이상), BlueZ |
-| iOS | 다음 버전에서 지원 |
 
 ## 설치
 
@@ -254,6 +284,34 @@ await band.disconnect();
 <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
 <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 ```
+
+### iOS
+
+`ios/Runner/Info.plist`에 블루투스 사용 문구를 넣습니다.
+
+```xml
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>PPG 장비와 연결하는 데 블루투스를 사용합니다.</string>
+```
+
+### macOS
+
+`macos/Runner/DebugProfile.entitlements`와 `macos/Runner/Release.entitlements` 두 파일에
+블루투스 권한을 넣습니다.
+
+```xml
+<key>com.apple.security.device.bluetooth</key>
+<true/>
+```
+
+`macos/Runner/Info.plist`에 블루투스 사용 문구를 넣습니다.
+
+```xml
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>PPG 장비와 연결하는 데 블루투스를 사용합니다.</string>
+```
+
+배포 대상은 macOS 12.0 이상이어야 합니다(`macos/Podfile`의 `platform :osx, '12.0'`).
 
 ### Linux
 

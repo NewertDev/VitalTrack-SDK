@@ -1,3 +1,9 @@
+## 2.1.0
+
+- iOS (16.0 and later) and macOS (12.0 and later, Apple Silicon and Intel).
+  The example app runs on both; see the README for the Bluetooth usage text
+  and the macOS entitlement.
+
 ## 2.0.0
 
 - First release: scan, connect, start/stop; PPG, motion (acceleration,

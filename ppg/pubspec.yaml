@@ -1,6 +1,6 @@
 name: vitaltrack_ppg
 description: "VitalTrack PPG SDK: connect to VitalTrack PPG bands and receive PPG, motion and battery state on an even 50 Hz timeline."
-version: 2.0.0
+version: 2.1.0
 publish_to: 'none'
 
 environment:
@@ -25,6 +25,7 @@ flutter:
   #   linux/lib/libvitaltrack_ppg_core.so
   #   windows/lib/vitaltrack_ppg_core.dll
   #   ios/Frameworks/VitalTrackPpgCore.xcframework
+  #   macos/Frameworks/VitalTrackPpgCore.xcframework
   plugin:
     platforms:
       android:
@@ -32,6 +33,8 @@ flutter:
       ios:
         ffiPlugin: true
       linux:
+        ffiPlugin: true
+      macos:
         ffiPlugin: true
       windows:
         ffiPlugin: true
