@@ -4,8 +4,8 @@ Newert VitalTrack 장비에서 데이터를 받는 Flutter SDK 모음입니다. 
 
 | SDK | 폴더 | 패키지 | 플랫폼 |
 |---|---|---|---|
-| **VitalTrack EEG** — 원본(raw) EEG(최대 8채널, 250 Hz), 전극 접촉, 밴드파워, 움직임, 배터리 | [`eeg/`](eeg/README.md) | `vitaltrack_eeg` | Android, iOS, Windows, Linux |
-| **VitalTrack PPG** — PPG, 움직임(가속도·회전·지자기), 배터리 (50 Hz) | [`ppg/`](ppg/README.md) | `vitaltrack_ppg` | Android, Windows, Linux |
+| **VitalTrack EEG** — 원본(raw) EEG(최대 8채널, 250 Hz), 전극 접촉, 밴드파워, 움직임, 배터리 | [`eeg/`](eeg/README.md) | `vitaltrack_eeg` | Android, iOS, macOS, Windows, Linux |
+| **VitalTrack PPG** — PPG, 움직임(가속도·회전·지자기), 배터리 (50 Hz) | [`ppg/`](ppg/README.md) | `vitaltrack_ppg` | Android, iOS, macOS, Windows, Linux |
 
 ## 설치 (EEG)
 
@@ -65,8 +65,8 @@ Flutter SDKs for Newert VitalTrack devices, one folder per device.
 
 | SDK | Folder | Package | Platforms |
 |---|---|---|---|
-| **VitalTrack EEG** — raw EEG (up to 8 channels, 250 Hz), electrode contact, band power, motion, battery | [`eeg/`](eeg/README.md) | `vitaltrack_eeg` | Android, iOS, Windows, Linux |
-| **VitalTrack PPG** — PPG, motion (acceleration, rotation, magnetic field), battery (50 Hz) | [`ppg/`](ppg/README.md) | `vitaltrack_ppg` | Android, Windows, Linux |
+| **VitalTrack EEG** — raw EEG (up to 8 channels, 250 Hz), electrode contact, band power, motion, battery | [`eeg/`](eeg/README.md) | `vitaltrack_eeg` | Android, iOS, macOS, Windows, Linux |
+| **VitalTrack PPG** — PPG, motion (acceleration, rotation, magnetic field), battery (50 Hz) | [`ppg/`](ppg/README.md) | `vitaltrack_ppg` | Android, iOS, macOS, Windows, Linux |
 
 Install either SDK by adding it to `pubspec.yaml` as a git dependency (`path: eeg` or `path: ppg`,
 see above). The PPG SDK needs a band with firmware 2.0.0 or later.
