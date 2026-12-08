@@ -1,3 +1,8 @@
+## 2.1.0
+
+- macOS (12.0 and later, Apple Silicon and Intel). The example app runs on
+  macOS; see the README for the Bluetooth entitlement and usage text.
+
 ## 2.0.0
 
 - Stream API simplified (breaking): `StreamNotice` reports stream restarts

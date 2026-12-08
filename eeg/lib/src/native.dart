@@ -149,7 +149,7 @@ class CoreLibrary {
       return DynamicLibrary.open('libvitaltrack_core.so');
     }
     if (Platform.isWindows) return DynamicLibrary.open('vitaltrack_core.dll');
-    if (Platform.isIOS) {
+    if (Platform.isIOS || Platform.isMacOS) {
       return DynamicLibrary.open('VitalTrackCore.framework/VitalTrackCore');
     }
     throw UnsupportedError(

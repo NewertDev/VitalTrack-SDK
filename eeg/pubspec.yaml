@@ -1,6 +1,6 @@
 name: vitaltrack_eeg
 description: "VitalTrack EEG SDK: connect to VitalTrack EEG boards and receive raw EEG, electrode contact, band power, motion and battery state."
-version: 2.0.0
+version: 2.1.0
 publish_to: 'none'
 
 environment:
@@ -25,6 +25,7 @@ flutter:
   #   linux/lib/libvitaltrack_core.so
   #   windows/lib/vitaltrack_core.dll
   #   ios/Frameworks/VitalTrackCore.xcframework
+  #   macos/Frameworks/VitalTrackCore.xcframework
   plugin:
     platforms:
       android:
@@ -32,6 +33,8 @@ flutter:
       ios:
         ffiPlugin: true
       linux:
+        ffiPlugin: true
+      macos:
         ffiPlugin: true
       windows:
         ffiPlugin: true

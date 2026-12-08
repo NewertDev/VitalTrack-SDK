@@ -5,7 +5,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'vitaltrack_eeg'
-  s.version          = '2.0.0'
+  s.version          = '2.1.0'
   s.summary          = 'VitalTrack EEG SDK'
   s.description      = 'Connect to VitalTrack EEG boards and receive raw EEG.'
   s.homepage         = 'https://newert.co.kr'
