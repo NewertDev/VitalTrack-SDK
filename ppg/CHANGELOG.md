@@ -1,4 +1,4 @@
-## 2.1.0
+## Platform support updates
 
 - iOS (16.0 and later) and macOS (12.0 and later, Apple Silicon and Intel).
   The example app runs on both; see the README for the Bluetooth usage text

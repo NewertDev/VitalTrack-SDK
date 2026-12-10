@@ -1,4 +1,4 @@
-## 2.1.0
+## Platform support updates
 
 - macOS (12.0 and later, Apple Silicon and Intel). The example app runs on
   macOS; see the README for the Bluetooth entitlement and usage text.

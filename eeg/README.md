@@ -84,7 +84,7 @@ A complete example is in `example/` (scan, connect, channel selection, waveforms
 | `eeg` | `List<EegSample>`: raw EEG, 8 channels (µV) | In the batches the board sends (about 5 samples; 250 samples per second) |
 | `contact` | 8 × `ContactState`: `good`, `weak`, `detached`, `waiting` (not judged yet), `unused` | 1 s |
 | `bandPower` | `BandPowerUpdate`: relative δ θ α β γ share per channel (%), last 8 s | 1 s |
-| `motion` | `List<MotionSample>`: acceleration (g) and rotation (°/s), with the position on the EEG timeline | About 104 Hz |
+| `motion` | `List<MotionSample>`: acceleration (g) and rotation (°/s), with the position on the EEG timeline | — |
 | `battery` | `BatteryState`: level (%), voltage (mV), power (battery / USB charging / USB charged) | On change, at least every 30 s |
 | `notices` | Stream restarts (`restarted`) | When they happen |
 | `state` | `connected` / `disconnected` | On change |
@@ -246,7 +246,7 @@ await board.disconnect();
 | `eeg` | `List<EegSample>`: 원본(raw) EEG 8채널 (µV) | 보드가 보내는 묶음 단위 (약 5샘플, 1초 250샘플) |
 | `contact` | `List<ContactState>` 8개: `good`(정상), `weak`(약함), `detached`(부착 안됨), `waiting`(판정 전), `unused`(사용 안 함) | 1초 |
 | `bandPower` | `BandPowerUpdate`: 채널별 δ θ α β γ 상대 비율 (%), 최근 8초 | 1초 |
-| `motion` | `List<MotionSample>`: 가속도(g)·회전(°/s), EEG 시간축 위치 포함 | 약 104 Hz |
+| `motion` | `List<MotionSample>`: 가속도(g)·회전(°/s), EEG 시간축 위치 포함 | — |
 | `battery` | `BatteryState`: 잔량(%), 전압(mV), 전원(배터리/USB 충전 중/USB 충전 완료) | 변할 때, 최소 30초마다 |
 | `notices` | 스트림 재시작(`restarted`) | 발생할 때 |
 | `state` | `connected` / `disconnected` | 변할 때 |
