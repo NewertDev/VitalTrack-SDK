@@ -1,4 +1,15 @@
-# VitalTrack PPG & Motion Device Manual · 장비 매뉴얼
+# VitalTrack PPG & Motion Manuals · 매뉴얼
+
+## App manual · 앱 매뉴얼
+
+- [English (PDF)](VitalTrack_PPG_Motion_Manual_en.pdf)
+- [한국어 (PDF)](VitalTrack_PPG_Motion_Manual_ko.pdf)
+
+Covers the VitalTrack app for PPG & Motion: installation, connecting the device, measuring, and managing saved files.
+
+VitalTrack 앱의 설치, 장비 연결, 측정, 저장 파일 관리를 설명합니다.
+
+## Device manual · 장비 매뉴얼
 
 - [English (PDF)](VitalTrack_PPG_Motion_Device_Manual_en.pdf)
 - [한국어 (PDF)](VitalTrack_PPG_Motion_Device_Manual_ko.pdf)
