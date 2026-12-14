@@ -11,7 +11,6 @@ A Flutter package that connects to the VitalTrack PPG band and delivers **PPG**,
   receives data.
 - **The app stores the data.** The SDK only provides streams.
 - Samples arrive on an even timeline of 50 per second.
-- For bands with firmware 2.0.0 or later.
 
 | Platform | Support |
 |---|---|
@@ -93,7 +92,7 @@ A complete example is in `example/` (scan, connect, waveforms, CSV saving).
 | `ppg` | PPG reading, 0 to 65535 (arbitrary units); 0 while the band is not worn |
 | `acceleration` | x, y, z in m/s² |
 | `rotation` | x, y, z in rad/s |
-| `magnetic` | x, y, z in µT |
+| `magnetic` | x, y, z in μT |
 | `restart` | First sample after a break in the stream |
 
 - **Heart rate on the band**: the band does not compute a heart rate. If your app computes
@@ -181,7 +180,6 @@ Flutter 패키지입니다.
 - 밴드 연결과 통신은 SDK가 합니다. 앱은 함수를 호출하고 데이터를 받기만 하면 됩니다.
 - 데이터 **저장은 앱이 합니다.** SDK는 스트림만 제공합니다.
 - 샘플은 1초에 50개씩 고른 시간축으로 들어옵니다.
-- 펌웨어 2.0.0 이상의 밴드에서 동작합니다.
 
 | 플랫폼 | 지원 |
 |---|---|
@@ -263,7 +261,7 @@ await band.disconnect();
 | `ppg` | PPG 값, 0~65535 (임의 단위). 밴드를 차지 않으면 0 |
 | `acceleration` | x, y, z (m/s²) |
 | `rotation` | x, y, z (rad/s) |
-| `magnetic` | x, y, z (µT) |
+| `magnetic` | x, y, z (μT) |
 | `restart` | 스트림이 끊겼다 이어진 뒤의 첫 샘플 |
 
 - **밴드의 심박수 표시**: 밴드는 심박수를 계산하지 않습니다. 앱에서 계산한 값을 `showHeartRate(bpm)`으로 밴드 화면에 표시할 수 있습니다(0이면 지움).
