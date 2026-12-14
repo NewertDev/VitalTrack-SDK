@@ -14,7 +14,7 @@ electrode contact, band power, motion (accelerometer and gyroscope) and battery 
 
 | Platform | Support |
 |---|---|
-| Android | 7.0 (API 24) or later, arm64-v8a / armeabi-v7a / x86_64 |
+| Android | 11 (API 30) or later, arm64-v8a / armeabi-v7a / x86_64 |
 | iOS | 16.0 or later |
 | macOS | 12.0 or later, Apple Silicon / Intel |
 | Windows | 10 or later, x64 |
@@ -176,7 +176,7 @@ VitalTrack EEG 보드에 연결해 **원본(raw) EEG**, 전극 접촉 상태, �
 
 | 플랫폼 | 지원 |
 |---|---|
-| Android | 7.0 (API 24) 이상, arm64-v8a / armeabi-v7a / x86_64 |
+| Android | 11 (API 30) 이상, arm64-v8a / armeabi-v7a / x86_64 |
 | iOS | 16.0 이상 |
 | macOS | 12.0 이상, Apple Silicon / Intel |
 | Windows | 10 이상, x64 |

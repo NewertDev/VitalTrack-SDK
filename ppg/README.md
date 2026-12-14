@@ -15,7 +15,7 @@ A Flutter package that connects to the VitalTrack PPG band and delivers **PPG**,
 
 | Platform | Support |
 |---|---|
-| Android | 7.0 (API 24) or later, arm64-v8a / armeabi-v7a / x86_64 |
+| Android | 11 (API 30) or later, arm64-v8a / armeabi-v7a / x86_64 |
 | iOS | 16.0 or later |
 | macOS | 12.0 or later, Apple Silicon / Intel |
 | Windows | 10 or later, x64 |
@@ -185,7 +185,7 @@ Flutter 패키지입니다.
 
 | 플랫폼 | 지원 |
 |---|---|
-| Android | 7.0 (API 24) 이상, arm64-v8a / armeabi-v7a / x86_64 |
+| Android | 11 (API 30) 이상, arm64-v8a / armeabi-v7a / x86_64 |
 | iOS | 16.0 이상 |
 | macOS | 12.0 이상, Apple Silicon / Intel |
 | Windows | 10 이상, x64 |
