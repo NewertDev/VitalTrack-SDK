@@ -34,7 +34,7 @@ class ExampleHome extends StatefulWidget {
 
 class _ExampleHomeState extends State<ExampleHome> {
   static const int _plotSamples = 250 * 5;
-  static const int _motionSamples = 104 * 5;
+  static const int _motionSamples = 520;
   static const List<Color> _axisColors = <Color>[
     Color(0xFFC2414D),
     Color(0xFF0F9D8A),

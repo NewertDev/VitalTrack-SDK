@@ -164,7 +164,7 @@ class EegConnection {
   /// Relative band power, once a second.
   Stream<BandPowerUpdate> get bandPower => _bandPower.stream;
 
-  /// Motion-sensor samples (about 104 per second) while streaming.
+  /// Motion-sensor samples while streaming.
   Stream<List<MotionSample>> get motion => _motion.stream;
 
   /// Battery state when it changes (and at least every 30 s).
