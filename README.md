@@ -9,6 +9,13 @@ Flutter SDKs for Newert VitalTrack devices, one folder per device.
 | **VitalTrack EEG** — raw EEG (up to 8 channels, 250 Hz), electrode contact, band power, motion, battery | [`eeg/`](eeg/README.md) | `vitaltrack_eeg` | Android, iOS, macOS, Windows, Linux |
 | **VitalTrack PPG** — PPG, motion (acceleration, rotation, magnetic field), battery (50 Hz) | [`ppg/`](ppg/README.md) | `vitaltrack_ppg` | Android, iOS, macOS, Windows, Linux |
 
+## Manuals
+
+| Device | User manual (device and app) | SDK developer manual |
+|---|---|---|
+| VitalTrack EEG | [English](docs/eeg/VitalTrack_EEG_Manual_en.pdf) · [Korean](docs/eeg/VitalTrack_EEG_Manual_ko.pdf) | [English](docs/eeg/VitalTrack_EEG_SDK_Manual_en.pdf) · [Korean](docs/eeg/VitalTrack_EEG_SDK_Manual_ko.pdf) |
+| VitalTrack PPG&Motion | [English](docs/ppg/VitalTrack_PPG_Motion_Manual_en.pdf) · [Korean](docs/ppg/VitalTrack_PPG_Motion_Manual_ko.pdf) | [English](docs/ppg/VitalTrack_PPG_SDK_Manual_en.pdf) · [Korean](docs/ppg/VitalTrack_PPG_SDK_Manual_ko.pdf) |
+
 ## Installation
 
 Add the package for your device to `pubspec.yaml`, then run `flutter pub get`. The PPG SDK requires band firmware 2.0.0 or later.
@@ -49,6 +56,13 @@ Newert VitalTrack 장비에서 데이터를 받는 Flutter SDK 모음입니다. 
 |---|---|---|---|
 | **VitalTrack EEG** — 원본(raw) EEG(최대 8채널, 250 Hz), 전극 접촉, 밴드파워, 움직임, 배터리 | [`eeg/`](eeg/README.md) | `vitaltrack_eeg` | Android, iOS, macOS, Windows, Linux |
 | **VitalTrack PPG** — PPG, 움직임(가속도·회전·지자기), 배터리 (50 Hz) | [`ppg/`](ppg/README.md) | `vitaltrack_ppg` | Android, iOS, macOS, Windows, Linux |
+
+## 매뉴얼
+
+| 장비 | 사용자 매뉴얼 (장비와 앱) | SDK 개발자 매뉴얼 |
+|---|---|---|
+| VitalTrack EEG | [한국어](docs/eeg/VitalTrack_EEG_Manual_ko.pdf) · [English](docs/eeg/VitalTrack_EEG_Manual_en.pdf) | [한국어](docs/eeg/VitalTrack_EEG_SDK_Manual_ko.pdf) · [English](docs/eeg/VitalTrack_EEG_SDK_Manual_en.pdf) |
+| VitalTrack PPG&Motion | [한국어](docs/ppg/VitalTrack_PPG_Motion_Manual_ko.pdf) · [English](docs/ppg/VitalTrack_PPG_Motion_Manual_en.pdf) | [한국어](docs/ppg/VitalTrack_PPG_SDK_Manual_ko.pdf) · [English](docs/ppg/VitalTrack_PPG_SDK_Manual_en.pdf) |
 
 ## 설치 (EEG)
 
